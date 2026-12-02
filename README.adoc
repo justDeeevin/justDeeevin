@@ -18,13 +18,12 @@ Lately I've become a bit of an avid Nix developer, and I've been trying to contr
 [%collapsible]
 ====
 - {by-name}/sy/syspower/package.nix[Syspower]
-- {by-name}/as/ashell/package.nix[Ashell]
-- {hm-modules}/programs/ashell.nix[Ashell home-manager module]
-- https://github.com/nix-community/stylix/blob/master/modules/ashell/hm.nix[Ashell stylix module]
 - {by-name}/te/textlsp/package.nix[textlsp]
+- https://github.com/nixos/nixpkgs/blob/master/pkgs/development/python-modules/language-tool-python/default.nix[language-tool-python]
 - {hm-modules}/programs/quickshell.nix[quickshell home-manager module]
-- https://github.com/notashelf/nvf/blob/master/modules/plugins/assistant/supermaven-nvim.nix[Supermaven plugin in nvf]
 - {by-name}/ug/ugdb/package.nix[ugdb]
+- {by-name}/gr/grimoire-deadlock/package.nix[the Grimoire mod manager]
+- {by-name}/vp/vpkmerge-cli/package.nix[the vpkmerge cli]
 ====
 
 Don't have a good day, have a great one.
